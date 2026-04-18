@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Website Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 id="text-to-change">Website Saya</h1>
+            <p class="header-subtitle">Koleksi Otomotif Terbaik</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="burger-menu" id="burgerBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="catalog.html" class="nav-link">Katalog</a>
+                <a href="form.html" class="nav-link">Form</a>
+                <a href="tabel.html" class="nav-link">Tabel</a>
+                <a href="https://www.google.com" target="_blank" class="nav-link">Google</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Selamat Datang di Website Saya</h2>
+            <p>Jelajahi koleksi kendaraan impian dan artikel eksklusif tentang otomotif terkini</p>
+            <button class="btn btn-primary" onclick="changeText()">Ubah Teks</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="konten-utama">
+            <article id="artikel" class="article-card">
+                <div class="article-header">
+                    <h2>Koleksi Kendaraan Premium</h2>
+                </div>
+                <p class="article-text">Kami menghadirkan koleksi lengkap berbagai merek kendaraan premium dengan spesifikasi terbaik. Dari performa tinggi hingga design elegan, semua ada di sini.</p>
+                <button id="toggleArtikel" class="btn btn-secondary">Toggle Artikel</button>
+                
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <h3>Porsche Tampak Depan</h3>
+                        <img src="./images/PorscheF.png" alt="Porsche tampak depan">
+                    </div>
+                    <div class="gallery-item">
+                        <h3>Subaru BRZ 1</h3>
+                        <img src="./images/BRZ1.png" alt="Subaru BRZ 1">
+                    </div>
+                    <div class="gallery-item">
+                        <h3>Subaru BRZ 2</h3>
+                        <img src="./images/BRZ2.png" alt="Subaru BRZ 2">
+                    </div>
+                    <div class="gallery-item">
+                        <h3>Porsche Tampak Belakang</h3>
+                        <img src="./images/PorscheB.png" alt="Porsche tampak belakang">
+                    </div>
+                </div>
+            </article>
+
+            <aside class="sidebar">
+                <div class="sidebar-card">
+                    <h3>📰 Artikel Terkait</h3>
+                    <ul class="related-articles">
+                        <li>
+                            <a href="#">Topspeed Subaru</a>
+                        </li>
+                        <li>
+                            <a href="#">Modif Porsche</a>
+                        </li>
+                        <li>
+                            <a href="#">Performa Terbaik 2026</a>
+                        </li>
+                        <li>
+                            <a href="#">Tips Merawat Mobil</a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </section>
+        
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Website Saya - Koleksi Otomotif. All rights reserved.</p>
+            <p class="footer-text">Dibuat dengan ❤️ menggunakan HTML & CSS</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Kontak - Website Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Website Saya</h1>
+            <p class="header-subtitle">Hubungi Kami Melalui Form Ini</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="burger-menu" id="burgerBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalog.html" class="nav-link">Katalog</a>
+                <a href="#" class="nav-link active">Form</a>
+                <a href="tabel.html" class="nav-link">Tabel</a>
+                <a href="https://www.google.com" target="_blank" class="nav-link">Google</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Form Kontak Kami</h2>
+            <p>Isi form di bawah ini untuk mengirim pesan kepada kami</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="form-wrapper">
+            <form class="form" onsubmit="handleSubmit(event)">
+                <div class="form-header">
+                    <h2>📝 Silahkan Isi Form Kontak</h2>
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" placeholder="Masukkan nama lengkap Anda" oninput="displayInput(event)" required>
+                    <p class="input-info">Nama display: <span id="name-display">-</span></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="kota">Kota</label>
+                    <input type="text" id="kota" placeholder="Masukkan kota Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" rows="6" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Website Saya - Koleksi Otomotif. All rights reserved.</p>
+            <p class="footer-text">Dibuat dengan ❤️ menggunakan HTML & CSS</p>
+        </div>
+    </footer>
+
+    <div id="validationModal" class="modal" onclick="closeModal(event)">
+        <div class="modal-card" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <span id="modalIcon">⚠️</span>
+                <h3 id="modalTitle">Peringatan</h3>
+            </div>
+            <div class="modal-body">
+                <p id="modalMessage">Pesan validasi akan ditampilkan di sini</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" onclick="closeModal(event)">OK</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Tabel - Website Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Website Saya</h1>
+            <p class="header-subtitle">Kelola Data Pengunjung</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="burger-menu" id="burgerBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalog.html" class="nav-link">Katalog</a>
+                <a href="form.html" class="nav-link">Form</a>
+                <a href="tabel.html" class="nav-link active">Tabel</a>
+                <a href="https://www.google.com" target="_blank" class="nav-link">Google</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Manajemen Data</h2>
+            <p>Tambah dan kelola data pengunjung dengan mudah</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="table-section">
+            <div class="form-card">
+                <h2>➕ Tambah Data Baru</h2>
+                <form id="add-data-form" class="form-grid">
+                    <div class="form-group">
+                            <label for="nama">Nama Lengkap:</label>
+                            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="Masukkan email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="kota">Kota:</label>
+                            <input type="text" id="kota" placeholder="Masukkan kota" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="pesan">Pesan:</label>
+                            <textarea id="pesan" rows="3" placeholder="Masukkan pesan" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Tambah Data</button>
+                    </form>
+                </div>
+
+            <div class="table-card">
+                <div class="table-header">
+                    <h2>📊 Data Tabel</h2>
+                    <div class="table-actions">
+                        <button id="toggleTable" class="btn btn-secondary">👁️ Tampilkan/Sembunyikan</button>
+                        <button id="removeLastRow" class="btn btn-secondary">🗑️ Hapus Baris Terakhir</button>
+                    </div>
+                </div>
+                
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nama Lengkap</th>
+                                <th>Email</th>
+                                <th>Kota</th>
+                                <th>Pesan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Data dimuat dari JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Website Saya - Koleksi Otomotif. All rights reserved.</p>
+            <p class="footer-text">Dibuat dengan ❤️ menggunakan HTML & CSS</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
